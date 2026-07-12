@@ -1,3 +1,6 @@
+
+#Created By 221
+
 # 🤖 QQ AI Chat — 你的 QQ AI 代聊机器人
 
 **一句话介绍：** 给你的 QQ 号装一个 AI 大脑，自动帮你回消息。
@@ -55,16 +58,16 @@
 如果你的电脑装了 Git，打开终端（Windows 按 `Win+R` 输入 `cmd` 回车），输入：
 
 ```bash
-git clone https://github.com/你的用户名/qq-ai-chat.git
-cd qq-ai-chat
+git clone https://github.com/hikinginthewind/qq-ai-chatbot.git
+cd qq-ai-chatbot
 ```
 
 **方法 B：直接下载 ZIP**
 
 1. 在 GitHub 项目页面点击绿色的 `<> Code` 按钮
 2. 选择 `Download ZIP`
-3. 解压到你想要的位置，比如 `D:\qq-ai-chat`
-4. 终端里进入这个目录：`cd D:\qq-ai-chat`
+3. 解压到你想要的位置，比如 `D:\qq-ai-chatbot`
+4. 终端里进入这个目录：`cd D:\qq-ai-chatbot`
 
 > ❓ **什么是"终端"？** — Windows 上叫「命令提示符」或 PowerShell，Mac 上叫「终端」。实在不会的话，在文件夹的地址栏直接输入 `cmd` 回车就能打开。
 
@@ -90,7 +93,7 @@ python --version
 
 **3.2 安装依赖**
 
-在项目目录里（`qq-ai-chat` 文件夹内），终端输入：
+在项目目录里（`qq-ai-chatbot` 文件夹内），终端输入：
 
 ```bash
 pip install -r requirements.txt
@@ -684,7 +687,7 @@ asyncio.create_task(bubble_loop(handler))
 ## 📁 项目文件说明
 
 ```
-qq-ai-chat/
+qq-ai-chatbot/
 ├── bridge.py              ← 主程序，你运行的就是这个
 ├── config.json            ← 机器人设置（密码、白名单、性格）
 ├── .env                   ← API 密钥（你自己创建的，不能泄露）
