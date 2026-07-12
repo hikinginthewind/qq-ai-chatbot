@@ -1,0 +1,20 @@
+{
+  "napcat": {
+    "ws_url": "ws://127.0.0.1:3001",
+    "http_url": "http://127.0.0.1:3000",
+    "access_token": "qq-ai-bridge"
+  },
+  "password": "123456",
+  "auto_reply": {
+    "enabled": false,
+    "private_chat": true,
+    "group_chat": false,
+    "group_at_only": true,
+    "group_whitelist": []
+  },
+  "style": {
+    "name": "我",
+    "description": "在这里描述你的AI机器人性格",
+    "custom_prompt": ""
+  }
+}
